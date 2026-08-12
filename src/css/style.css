@@ -17,7 +17,26 @@ body{
 }
 
 #topo{
+    position: relative;
     background: #dbcd87;
     height: 15.4em;
     min-height: 250px;
+}
+
+#area-logo{
+    position: absolute;
+    background: url(../assets/img/topo-imagem-principal.png) no-repeat;
+    width: 100%;
+    height: 250px;
+    top: 0;
+    left: 0;
+}
+
+#area-menu{
+    position: absolute;
+    background: url(../assets/img/topo-imagem-lateral.png) no-repeat;
+    width: 450px;
+    height: 250px;
+    top: 0;
+    right: 0;
 }
